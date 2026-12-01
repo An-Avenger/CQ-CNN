@@ -1,0 +1,4 @@
+n_test_subjects,n_test_slices,slice_roc_auc,slice_bal_acc,slice_sens,patient_roc_auc,patient_bal_acc,patient_sens,fold
+30,1689,0.2739,33.96,52.94,0.3793,50.0,100.0,1
+30,1894,0.478,50.0,100.0,0.3793,50.0,100.0,2
+29,1603,0.7156,50.06,100.0,0.6786,50.0,100.0,3

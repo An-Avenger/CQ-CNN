@@ -1,0 +1,18 @@
+{
+  "n_splits": 3,
+  "total_unique_subjects": 89,
+  "total_test_slices": 5186,
+  "slice_roc_auc_mean": 0.4892,
+  "slice_roc_auc_std": 0.2211,
+  "slice_roc_auc_95ci": [
+    0.3625,
+    0.4912
+  ],
+  "patient_roc_auc_mean": 0.4791,
+  "patient_roc_auc_std": 0.1728,
+  "patient_roc_auc_95ci": [
+    0.2644,
+    0.7273
+  ],
+  "patient_sens_mean": 100.0
+}
